@@ -12,5 +12,5 @@ C:\SqlTool\sql-tool\target>java -jar sql-tool-1.0-SNAPSHOT.jar [LocalWork].[dbo]
 2. right table name
 3. left table comma separated list of primary keys
 4. right table comma separated list of primary keys
-5. left table comma separated list of all columns
-6. right table comma separated list of all columns
+5. left table comma separated list of all columns (including primary keys)
+6. right table comma separated list of all columns (including primary keys)
